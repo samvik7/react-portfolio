@@ -18,7 +18,7 @@ function Projects() {
       title: 'Cardreamer Animatic',
       shortDescription: 'A short animatic about a game proposal.',
       longDescription:
-        'I made this animatic as the major assessment 3 of our course Principles of 2D Animation. This animatic serves as a trailer for a game proposal I made up for the course. The game is a roguelike deckbuilder inspired by the game Slay the Spire. This animatic shows the main character of the game and his adventures through dreams.',
+        'I made this animatic as the Major assessment 3 of our course Principles of 2D Animation. This animatic serves as a trailer for a game proposal I made up for the course. The game is a roguelike deckbuilder inspired by the game Slay the Spire. This animatic shows the main character of the game and his adventures through dreams.',
     },
     {
       id: 2,
